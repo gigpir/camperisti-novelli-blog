@@ -1,36 +1,175 @@
-This is a [Next.js](https://nextjs.org) project bootstrapped with [`create-next-app`](https://nextjs.org/docs/app/api-reference/cli/create-next-app).
+# 🚐 Camperisti Novelli
 
-## Getting Started
+Un blog di viaggio moderno e responsive dedicato ai camperisti, costruito con Next.js 15, TypeScript e Tailwind CSS.
 
-First, run the development server:
+## ✨ Features
 
-```bash
-npm run dev
-# or
-yarn dev
-# or
-pnpm dev
-# or
-bun dev
+- 🎨 **Design moderno** con modalità chiara/scura
+- 📱 **Completamente responsive** per tutti i dispositivi
+- 🔍 **Ricerca in tempo reale** con Fuse.js
+- 🗺️ **Mappa interattiva** con pinpoint dei viaggi
+- 📷 **Carousel immagini** per ogni articolo
+- 🚀 **SEO ottimizzato** con Open Graph e Schema.org
+- ♿ **Accessibile** con navigazione da tastiera
+- 🌙 **Dark/Light mode** con toggle animato
+- 📊 **Google Analytics 4** integrato
+
+## 🛠️ Tecnologie
+
+- **Framework**: Next.js 15 con App Router
+- **Linguaggio**: TypeScript
+- **Styling**: Tailwind CSS con variabili CSS custom
+- **Ricerca**: Fuse.js per ricerca client-side
+- **Mappa**: Leaflet con React-Leaflet
+- **Animazioni**: Framer Motion
+- **Dati**: File JSON locale (senza database)
+- **Deployment**: Pronto per Vercel/Netlify
+
+## 🎨 Palette Colori
+
+### Modalità Chiara - "Terra e Natura"
+- **Primario**: `#2B7A78` (Teal profondo)
+- **Secondario**: `#F4A261` (Arancione caldo)
+- **Accento**: `#C07F00` (Ambra)
+
+### Modalità Scura - "Avventura Notturna"
+- **Primario**: `#64FFDA` (Teal luminoso)
+- **Secondario**: `#FFB74D` (Arancione dorato)
+- **Accento**: `#FFC107` (Oro brillante)
+
+## 🚀 Installazione
+
+1. **Clona il repository**
+   ```bash
+   git clone https://github.com/gigpir/camperisti-novelli-blog.git
+   cd camperisti-novelli-blog
+   ```
+
+2. **Installa le dipendenze**
+   ```bash
+   npm install
+   ```
+
+3. **Avvia il server di sviluppo**
+   ```bash
+   npm run dev
+   ```
+
+4. **Apri il browser su** [http://localhost:3000](http://localhost:3000)
+
+## 📁 Struttura del Progetto
+
+```
+src/
+├── app/                    # Next.js App Router
+│   ├── articoli/          # Pagine diari di viaggio
+│   ├── guide/             # Pagine guide pratiche
+│   ├── chi-siamo/         # Pagina about
+│   ├── mappa/             # Mappa interattiva
+│   └── layout.tsx         # Layout principale
+├── components/            # Componenti React
+├── contexts/              # Context providers (Theme)
+├── types/                 # Definizioni TypeScript
+└── utils/                 # Utility functions
+public/
+├── data.json              # Dati degli articoli
+└── images/                # Immagini del sito
 ```
 
-Open [http://localhost:3000](http://localhost:3000) with your browser to see the result.
+## 📝 Gestione Contenuti
 
-You can start editing the page by modifying `app/page.tsx`. The page auto-updates as you edit the file.
+I contenuti sono gestiti tramite il file `public/data.json`. Per aggiungere nuovi articoli:
 
-This project uses [`next/font`](https://nextjs.org/docs/app/building-your-application/optimizing/fonts) to automatically optimize and load [Geist](https://vercel.com/font), a new font family for Vercel.
+1. **Aggiungi le immagini** nella cartella `public/images/articles/`
+2. **Modifica `data.json`** aggiungendo il nuovo articolo:
 
-## Learn More
+```json
+{
+  "id": "006",
+  "type": "viaggio",
+  "title": "Nuovo Viaggio",
+  "slug": "nuovo-viaggio",
+  "excerpt": "Breve descrizione...",
+  "content": "Contenuto completo...",
+  "images": ["image1.jpg", "image2.jpg"],
+  "category": "Italia",
+  "tags": ["tag1", "tag2"],
+  "author": "Andrea",
+  "date": "2025-12-01",
+  "featured": false,
+  "location": { "lat": 45.4642, "lng": 9.19 }
+}
+```
 
-To learn more about Next.js, take a look at the following resources:
+## 🎯 Funzionalità Principali
 
-- [Next.js Documentation](https://nextjs.org/docs) - learn about Next.js features and API.
-- [Learn Next.js](https://nextjs.org/learn) - an interactive Next.js tutorial.
+### 🏠 Homepage
+- Hero image fullscreen
+- Sezione autori con foto
+- Articoli in evidenza
+- Ultimi articoli pubblicati
 
-You can check out [the Next.js GitHub repository](https://github.com/vercel/next.js) - your feedback and contributions are welcome!
+### 📖 Pagine Articoli
+- Lista filtrata per tipo (viaggi/guide)
+- Ricerca in tempo reale
+- Layout responsive a griglia
 
-## Deploy on Vercel
+### 📄 Articolo Singolo
+- Carousel immagini con thumbnails
+- Contenuto formattato
+- Articoli correlati
+- Metadata SEO ottimizzati
 
-The easiest way to deploy your Next.js app is to use the [Vercel Platform](https://vercel.com/new?utm_medium=default-template&filter=next.js&utm_source=create-next-app&utm_campaign=create-next-app-readme) from the creators of Next.js.
+### 🗺️ Mappa Interattiva
+- Visualizzazione di tutti i viaggi
+- Filtri per tipo di contenuto
+- Popup con anteprima articolo
+- Click per aprire l'articolo completo
 
-Check out our [Next.js deployment documentation](https://nextjs.org/docs/app/building-your-application/deploying) for more details.
+## 🌙 Dark Mode
+
+Il dark mode è implementato con:
+- Context Provider per stato globale
+- Variabili CSS custom per i colori
+- Persistenza in localStorage
+- Transizioni fluide tra modalità
+
+## 📊 Analytics & SEO
+
+- **Google Analytics 4** configurato
+- **Open Graph** meta tags
+- **Schema.org** structured data
+- **Sitemap** automatica
+- **Robots.txt** ottimizzato
+
+## 🚀 Deploy
+
+### Vercel (Raccomandato)
+1. Push su GitHub
+2. Connetti repository su Vercel
+3. Deploy automatico ad ogni push
+
+### Netlify
+1. Build del progetto: `npm run build`
+2. Upload della cartella `out/`
+
+## 🤝 Contribuire
+
+1. Fork del progetto
+2. Crea un branch (`git checkout -b feature/nuova-feature`)
+3. Commit delle modifiche (`git commit -m 'Aggiunge nuova feature'`)
+4. Push del branch (`git push origin feature/nuova-feature`)
+5. Apri una Pull Request
+
+## 📄 Licenza
+
+Questo progetto è sotto licenza MIT. Vedi il file `LICENSE` per i dettagli.
+
+## 👥 Autori
+
+**Andrea & Martina** - *Camperisti Novelli*
+- Instagram: [@camperistinovelli](https://instagram.com/camperistinovelli)
+
+---
+
+Fatto con ❤️ per la comunità dei camperisti
