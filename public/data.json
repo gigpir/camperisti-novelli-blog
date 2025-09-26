@@ -1,0 +1,96 @@
+{
+  "articles": [
+    {
+      "id": "001",
+      "type": "viaggio",
+      "title": "Weekend in Toscana",
+      "slug": "weekend-in-toscana",
+      "excerpt": "Il nostro primo weekend in Toscana in camper, tra borghi medievali e paesaggi mozzafiato. Un viaggio indimenticabile alla scoperta delle colline del Chianti.",
+      "content": "Il nostro weekend in Toscana è iniziato di buon mattino, con il camper carico di provviste e la voglia di esplorare. La prima tappa è stata San Gimignano, con le sue torri medievali che svettano all'orizzonte.\n\nAbbiamo parcheggiato in una delle aree di sosta consigliate e ci siamo incamminati verso il centro storico. Le stradine acciottolate, i palazzi storici e l'atmosfera magica del borgo ci hanno conquistato fin da subito.\n\nIl secondo giorno abbiamo esplorato le colline del Chianti, fermandoci in una cantina locale per una degustazione. Il panorama dalle colline è semplicemente incredibile, con i filari di vigne che si perdono a vista d'occhio.\n\nPer la notte abbiamo scelto un'area di sosta immersa nella natura, dove abbiamo potuto ammirare un tramonto spettacolare e cenare all'aperto con i prodotti locali acquistati durante la giornata.",
+      "images": ["toscana1.jpg", "toscana2.jpg", "toscana3.jpg"],
+      "category": "Italia",
+      "tags": ["camper", "natura", "borghi", "vino"],
+      "author": "Andrea",
+      "date": "2025-05-12",
+      "featured": true,
+      "location": { "lat": 43.7699, "lng": 11.2556 }
+    },
+    {
+      "id": "002",
+      "type": "guida",
+      "title": "Come preparare il camper per l'inverno",
+      "slug": "preparare-camper-inverno",
+      "excerpt": "Consigli pratici per proteggere il camper dal freddo e garantire un perfetto funzionamento anche durante la stagione invernale.",
+      "content": "Preparare il camper per l'inverno è fondamentale per mantenerlo in ottime condizioni e evitare danni costosi. Ecco una guida completa con tutti i passaggi necessari.\n\n**Controllo dell'impianto idrico**\nIl primo passo è svuotare completamente l'impianto idrico. Aprite tutti i rubinetti, scaricate il boiler e il serbatoio dell'acqua. Utilizzate dell'antigelo specifico per camper nei sifoni e nelle tubature.\n\n**Batteria e impianto elettrico**\nLa batteria va rimossa e conservata in un luogo asciutto, ricaricandola periodicamente. Controllate tutti i collegamenti elettrici e pulite i contatti.\n\n**Pneumatici e meccanica**\nVerificate la pressione degli pneumatici e, se possibile, sollevate il camper per evitare la deformazione delle gomme. Controllate i livelli di olio, liquido refrigerante e freni.\n\n**Pulizia e protezione**\nPulite accuratamente l'interno, rimuovendo tutti gli alimenti e i prodotti che potrebbero deteriorarsi. Utilizzate prodotti anti-umidità e coprite il camper con un telo protettivo.",
+      "images": ["guida-camper-inverno.jpg"],
+      "category": "Consigli",
+      "tags": ["manutenzione", "freddo", "preparazione"],
+      "author": "Martina",
+      "date": "2025-01-20",
+      "featured": false,
+      "location": { "lat": 45.4642, "lng": 9.19 }
+    },
+    {
+      "id": "003",
+      "type": "viaggio",
+      "title": "Avventura nelle Dolomiti",
+      "slug": "avventura-dolomiti",
+      "excerpt": "Un viaggio emozionante tra i passi dolomitici, alla scoperta di paesaggi alpini e tradizioni locali dell'Alto Adige.",
+      "content": "Le Dolomiti ci hanno sempre affascinato e finalmente siamo riusciti a organizzare un viaggio di una settimana in queste montagne spettacolari.\n\nIl nostro itinerario è iniziato dal Passo dello Stelvio, una delle strade più panoramiche d'Europa. La salita con il camper è stata impegnativa ma gratificante, con curve a tornanti che si aprono su panorami mozzafiato.\n\nAbbiamo sostato a Ortisei, nel cuore della Val Gardena, dove abbiamo potuto ammirare l'architettura tipica dell'Alto Adige e assaggiare i piatti della tradizione locale. I canederli e lo speck sono diventati i nostri piatti preferiti!\n\nLa tappa successiva è stata il Lago di Braies, con le sue acque cristalline che riflettono le cime dolomitiche. Nonostante la folla di turisti, siamo riusciti a trovare un momento di pace per goderci questo angolo di paradiso.\n\nIl viaggio si è concluso con l'attraversamento del Passo Pordoi, dove il tramonto sulle cime ha creato uno spettacolo di luci e colori indimenticabile.",
+      "images": ["dolomiti1.jpg", "dolomiti2.jpg", "dolomiti3.jpg", "dolomiti4.jpg"],
+      "category": "Italia",
+      "tags": ["montagna", "dolomiti", "panorami", "tradizioni"],
+      "author": "Andrea",
+      "date": "2025-07-15",
+      "featured": true,
+      "location": { "lat": 46.6773, "lng": 11.8267 }
+    },
+    {
+      "id": "004",
+      "type": "guida",
+      "title": "Scegliere l'area di sosta perfetta",
+      "slug": "scegliere-area-sosta",
+      "excerpt": "Come trovare e valutare le migliori aree di sosta per il tuo camper, con consigli pratici e app utili.",
+      "content": "Scegliere l'area di sosta giusta può fare la differenza tra un viaggio memorabile e un'esperienza frustrante. Ecco i nostri consigli per non sbagliare mai.\n\n**Ricerca preliminare**\nUtilizzate app come Park4Night, Camper Contact o iOverlander per individuare le aree di sosta. Leggete sempre le recensioni recenti e controllate le foto degli altri viaggiatori.\n\n**Cosa valutare**\n- Servizi disponibili (carico/scarico acqua, elettricità, wifi)\n- Sicurezza dell'area e illuminazione notturna\n- Vicinanza a servizi e attrazioni\n- Costo e modalità di pagamento\n- Presenza di ombra naturale\n- Rumorosità della zona\n\n**Arrivo e sistemazione**\nArrivate sempre con luce del giorno per valutare meglio l'area. Scegliete la piazzola più adatta alle dimensioni del vostro camper e verificate che tutti i servizi funzionino.\n\n**Rispetto delle regole**\nOgni area ha le sue regole: orari di silenzio, gestione dei rifiuti, uso dei servizi. Rispettarle garantisce che queste strutture rimangano disponibili per tutti i camperisti.",
+      "images": ["area-sosta1.jpg", "area-sosta2.jpg"],
+      "category": "Consigli",
+      "tags": ["sosta", "app", "servizi", "sicurezza"],
+      "author": "Martina",
+      "date": "2025-03-10",
+      "featured": false,
+      "location": { "lat": 41.9028, "lng": 12.4964 }
+    },
+    {
+      "id": "005",
+      "type": "viaggio",
+      "title": "Costa Brava in primavera",
+      "slug": "costa-brava-primavera",
+      "excerpt": "Un viaggio lungo la Costa Brava spagnola in primavera, tra calette nascoste, borghi costieri e la vivace Barcellona.",
+      "content": "La Costa Brava in primavera è una destinazione perfetta per i camperisti: temperature miti, poca folla e la natura che rinasce dopo l'inverno.\n\nIl nostro viaggio è iniziato a Cadaqués, il pittoresco borgo bianco che ha ispirato Salvador Dalí. Le stradine strette e la vista sul Mediterraneo creano un'atmosfera unica, perfetta per una passeggiata al tramonto.\n\nProseguendo verso sud, abbiamo scoperto Tossa de Mar con le sue mura medievali che si affacciano sul mare. La spiaggia della baia è perfetta per una sosta relax, mentre il centro storico offre ristoranti tradizionali dove gustare la paella.\n\nLa tappa a Lloret de Mar ci ha permesso di esplorare i Giardini di Santa Clotilde, un'oasi di pace con vista panoramica sulla costa. I sentieri botanici e le terrazze sul mare sono l'ideale per gli amanti della fotografia.\n\nIl viaggio si è concluso a Barcellona, dove abbiamo visitato le opere di Gaudí e passeggiato lungo Las Ramblas. Parcheggiare il camper in città non è semplice, ma ne vale assolutamente la pena.",
+      "images": ["costa-brava1.jpg", "costa-brava2.jpg", "costa-brava3.jpg"],
+      "category": "Europa",
+      "tags": ["mare", "spagna", "arte", "borghi"],
+      "author": "Martina",
+      "date": "2025-04-22",
+      "featured": true,
+      "location": { "lat": 42.2619, "lng": 3.1204 }
+    }
+  ],
+  "authors": {
+    "Andrea": { 
+      "bio": "Appassionato di natura e strade secondarie, Andrea ama esplorare luoghi poco conosciuti e condividere itinerari alternativi. La sua passione per la fotografia di paesaggio lo porta sempre alla ricerca del tramonto perfetto."
+    },
+    "Martina": { 
+      "bio": "Ama organizzare itinerari e fotografare i viaggi. Martina si occupa della parte logistica dei nostri viaggi e ha un occhio particolare per scoprire tradizioni locali e sapori autentici."
+    }
+  },
+  "categories": ["Italia", "Europa", "Consigli"],
+  "siteInfo": {
+    "title": "Camperisti Novelli",
+    "tagline": "Diari di viaggio e guide pratiche per camperisti",
+    "description": "Segui Andrea e Martina nei loro viaggi in camper attraverso l'Italia e l'Europa. Scopri itinerari, consigli pratici e guide per il tuo prossimo viaggio.",
+    "authors": "Andrea & Martina",
+    "instagram": "@camperistinovelli",
+    "mission": "Condividiamo le nostre avventure in camper per ispirare altri viaggiatori a scoprire la bellezza del viaggio lento. Ogni chilometro è una scoperta, ogni sosta un'opportunità per conoscere luoghi e persone nuove."
+  }
+}
